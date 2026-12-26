@@ -1,0 +1,6 @@
+{
+  "name": "Shambhavi & Mayank — Wedding Invitation",
+  "description": "An illustrated Indian wedding invitation for Shambhavi Pandey and Mayank Tripathi with a Ganesh opening blessing, ceremony schedule, venue details, gallery, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
